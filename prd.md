@@ -98,7 +98,7 @@ Seluruh data acara terpusat di `src/config/eventConfig.ts` agar mudah dipelihara
 - **Struktur Data / Konfigurasi Terkini:**
   - Pusat data statis terstruktur di `src/config/eventConfig.ts` (tanpa database).
   - Nomor WA panitia dikonfigurasi via `NEXT_PUBLIC_WHATSAPP_NUMBER` / `src/config/eventConfig.ts` (mode fallback membuka `https://wa.me/?text=...` jika belum diisi).
-  - Aset foto asli tersimpan di `public/images/poster-isra-miraj.jpg` (poster resmi), `public/images/speakers/kh-asep-dimyati.jpg`, `zamzam-ardabili.jpg`, `h-hafidz-hawasyi.jpg` (dipotong dari poster resmi), serta `public/images/speakers/tim-hadroh-nidaul-qolbi.jpg` (foto asli grup beresolusi 1024×768 dengan mode tampilan `objectFit: "contain"` agar seluruh 13 anggota tampil utuh).
+  - Aset foto asli tersimpan di `public/images/poster-isra-miraj.jpg` (poster resmi), `public/images/speakers/kh-asep-dimyati.jpg` (foto unggahan terbaru 225×225), `zamzam-ardabili.jpg`, `h-hafidz-hawasyi.jpg` (dipotong dari poster resmi), serta `public/images/speakers/tim-hadroh-nidaul-qolbi.jpg` (foto asli grup beresolusi 1024×768 dengan mode tampilan `objectFit: "contain"` agar seluruh 13 anggota tampil utuh).
   - Nama penyelenggara: `Panitia Peringatan Isra Mi'raj 1448 H Kp. Lembur Gede`.
 - **Logika Bisnis & Formula Hitung Aktif:**
   - Target waktu hitung mundur: `2026-12-20T18:30:00+07:00` (WIB) dengan status otomatis (`upcoming`, `ongoing`, `finished`).
@@ -109,3 +109,4 @@ Seluruh data acara terpusat di `src/config/eventConfig.ts` agar mudah dipelihara
   - `[v1.0.0 - Implementasi Penuh]` Pembangunan seluruh halaman undangan digital (Opening, Hero, Countdown, Tentang & Tema, 4 Kartu Pengisi Acara dengan foto asli poster, Detail Acara + Google Calendar/`.ics`, Google Maps + Salin Alamat, RSVP WhatsApp, Galeri + Lightbox, Footer + Bagikan WA, Navbar Pintar + Audio Player).
   - `[v1.0.1 - Pembaruan Foto Tim Hadroh]` Penggantian foto Tim Hadroh Nida'ul Qolbi dengan foto asli beresolusi 1024×768 serta penyesuaian tampilan `object-contain` di kartu Pengisi Acara dan Galeri agar seluruh 13 anggota terlihat utuh tanpa terpotong.
   - `[v1.0.2 - Perbaikan Build Vercel]` Perbaikan versi dependensi `postcss` pada `package.json` dari `^10.4.20` menjadi `^8.5.0` serta penambahan `.eslintrc.json` (`next/core-web-vitals`) agar `npm install` dan build di Vercel berjalan normal.
+  - `[v1.0.3 - Pembaruan Foto Penceramah]` Penggantian `public/images/speakers/kh-asep-dimyati.jpg` dengan foto baru berpose utuh (225×225 px) tanpa sisa teks poster.
