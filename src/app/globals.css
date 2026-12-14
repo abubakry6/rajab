@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: #faf8f2;
+  color: #02261e;
+  overflow-x: hidden;
+}
+
+/* Subtle Islamic geometric lattice pattern */
+.islamic-pattern-emerald {
+  background-color: #04392e;
+  background-image: radial-gradient(
+      circle at 20% 25%,
+      rgba(212, 175, 55, 0.12) 0%,
+      transparent 45%
+    ),
+    radial-gradient(
+      circle at 80% 75%,
+      rgba(20, 153, 125, 0.25) 0%,
+      transparent 45%
+    ),
+    url("data:image/svg+xml,%3Csvg width='72' height='72' viewBox='0 0 72 72' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23d4af37' stroke-opacity='0.09' stroke-width='1'%3E%3Cpath d='M36 0L46 26L72 36L46 46L36 72L26 46L0 36L26 26Z'/%3E%3Ccircle cx='36' cy='36' r='10'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.islamic-pattern-ivory {
+  background-color: #faf8f2;
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23064e3b' stroke-opacity='0.045' stroke-width='1'%3E%3Cpath d='M32 4L39 25L60 32L39 39L32 60L25 39L4 32L25 25Z'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    110deg,
+    #d4af37 0%,
+    #f9e596 35%,
+    #d4af37 55%,
+    #b58d21 80%,
+    #f9e596 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 7s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
