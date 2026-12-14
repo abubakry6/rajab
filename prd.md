@@ -97,7 +97,7 @@ Seluruh data acara terpusat di `src/config/eventConfig.ts` agar mudah dipelihara
   - Catatan lingkungan lokal: Node.js (`node.exe` / `npm`) belum terpasang di mesin Windows lokal saat pengerjaan, sehingga verifikasi dilakukan melalui tinjauan statis kode; build produksi dijalankan saat deploy ke Vercel atau setelah Node.js terpasang secara lokal.
 - **Struktur Data / Konfigurasi Terkini:**
   - Pusat data statis terstruktur di `src/config/eventConfig.ts` (tanpa database).
-  - Nomor WA panitia dikonfigurasi via `NEXT_PUBLIC_WHATSAPP_NUMBER` / `src/config/eventConfig.ts` (mode fallback membuka `https://wa.me/?text=...` jika belum diisi).
+  - Nomor WA panitia aktif: `6282117439305` (`082117439305`) sebagai default di `src/config/eventConfig.ts` (tetap dapat di-override melalui `NEXT_PUBLIC_WHATSAPP_NUMBER`).
   - Aset foto asli tersimpan di `public/images/poster-isra-miraj.jpg` (poster resmi), `public/images/speakers/kh-asep-dimyati.jpg` (foto unggahan terbaru 225×225), `zamzam-ardabili.jpg`, `h-hafidz-hawasyi.jpg` (dipotong dari poster resmi), serta `public/images/speakers/tim-hadroh-nidaul-qolbi.jpg` (foto asli grup beresolusi 1024×768 dengan mode tampilan `objectFit: "contain"` agar seluruh 13 anggota tampil utuh).
   - Nama penyelenggara: `Panitia Peringatan Isra Mi'raj 1448 H Kp. Lembur Gede`.
 - **Logika Bisnis & Formula Hitung Aktif:**
@@ -110,3 +110,4 @@ Seluruh data acara terpusat di `src/config/eventConfig.ts` agar mudah dipelihara
   - `[v1.0.1 - Pembaruan Foto Tim Hadroh]` Penggantian foto Tim Hadroh Nida'ul Qolbi dengan foto asli beresolusi 1024×768 serta penyesuaian tampilan `object-contain` di kartu Pengisi Acara dan Galeri agar seluruh 13 anggota terlihat utuh tanpa terpotong.
   - `[v1.0.2 - Perbaikan Build Vercel]` Perbaikan versi dependensi `postcss` pada `package.json` dari `^10.4.20` menjadi `^8.5.0` serta penambahan `.eslintrc.json` (`next/core-web-vitals`) agar `npm install` dan build di Vercel berjalan normal.
   - `[v1.0.3 - Pembaruan Foto Penceramah]` Penggantian `public/images/speakers/kh-asep-dimyati.jpg` dengan foto baru berpose utuh (225×225 px) tanpa sisa teks poster.
+  - `[v1.0.4 - Nomor WhatsApp Panitia]` Penetapan nomor WhatsApp panitia default `6282117439305` (`082117439305`) pada `src/config/eventConfig.ts` untuk tujuan langsung RSVP WhatsApp.

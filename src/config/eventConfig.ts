@@ -86,9 +86,8 @@ export const EVENT_CONFIG = {
     committeeName: "Panitia Peringatan Isra Mi'raj 1448 H Kp. Lembur Gede",
     // Isi nomor WhatsApp panitia format internasional tanpa +, misal "6281234567890",
     // atau atur lewat environment variable NEXT_PUBLIC_WHATSAPP_NUMBER di Vercel.
-    whatsappNumber: (process.env.NEXT_PUBLIC_WHATSAPP_NUMBER ?? "").replace(
-      /[^0-9]/g,
-      ""
-    ),
+    whatsappNumber: (
+      process.env.NEXT_PUBLIC_WHATSAPP_NUMBER || "6282117439305"
+    ).replace(/[^0-9]/g, ""),
   },
 } as const;
