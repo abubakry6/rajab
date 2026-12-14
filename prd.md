@@ -108,3 +108,4 @@ Seluruh data acara terpusat di `src/config/eventConfig.ts` agar mudah dipelihara
 - **Log Pembaruan Resmi:**
   - `[v1.0.0 - Implementasi Penuh]` Pembangunan seluruh halaman undangan digital (Opening, Hero, Countdown, Tentang & Tema, 4 Kartu Pengisi Acara dengan foto asli poster, Detail Acara + Google Calendar/`.ics`, Google Maps + Salin Alamat, RSVP WhatsApp, Galeri + Lightbox, Footer + Bagikan WA, Navbar Pintar + Audio Player).
   - `[v1.0.1 - Pembaruan Foto Tim Hadroh]` Penggantian foto Tim Hadroh Nida'ul Qolbi dengan foto asli beresolusi 1024×768 serta penyesuaian tampilan `object-contain` di kartu Pengisi Acara dan Galeri agar seluruh 13 anggota terlihat utuh tanpa terpotong.
+  - `[v1.0.2 - Perbaikan Build Vercel]` Perbaikan versi dependensi `postcss` pada `package.json` dari `^10.4.20` menjadi `^8.5.0` serta penambahan `.eslintrc.json` (`next/core-web-vitals`) agar `npm install` dan build di Vercel berjalan normal.
